@@ -1,3 +1,4 @@
+import React from "react";
 import AllocationPieChart from "./components/AllocationPieChart";
 import PortfolioControls from "./components/PortfolioControls";
 import VaRMeter from "./components/VaRMeter";

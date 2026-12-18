@@ -1,3 +1,4 @@
+import React from "react";
 export default function VaRMeter({ confidence, capital, shockPct, metrics }) {
   if (!metrics) return <p>Loading risk metrics...</p>;
   const { histVaR, varCash, portfolioVolatility, stress } = metrics;
